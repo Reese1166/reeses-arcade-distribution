@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "farm-life",
+      "name": "Farm Life",
+      "description": "Start a working farm, hire a crew and turn a roadside stand into a thriving business.",
+      "requirements": "Windows 10 or 11 • 64-bit",
+      "art": [
+        "farm-life.png",
+        "farm-life-2.png"
+      ],
+      "hidden": false,
+      "releases": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-29",
+          "channel": "stable",
+          "notes": "Playtest update 1 • Manage your saves, choose a starting farm and plan for changing weather.",
+          "exe": "FarmLife.exe",
+          "args": "",
+          "size": 108105701.0,
+          "parts": [
+            {
+              "name": "farm-life-0.2.0.zip",
+              "size": 44614025,
+              "sha256": "46DF2217096B81FAA6B826B7DD8DB74C8514864A1B358059CC331C84900BD5AD"
+            }
+          ],
+          "tag": "farm-life-0.2.0"
+        }
+      ]
+    },
+    {
+      "id": "unqualified",
+      "name": "Unqualified",
+      "description": "Three seats. One plane. Fly five routes together on Puffin Air, or practice in the solo sandbox.",
+      "requirements": "Windows 10 or 11 • 64-bit",
+      "art": [
+        "unqualified.png",
+        "unqualified-2.png"
+      ],
+      "hidden": false,
+      "releases": [
+        {
+          "version": "0.13.0",
+          "date": "2026-12-29",
+          "channel": "stable",
+          "notes": "Playtest 13 • Online and LAN co-op with role-specific voice, cockpit communication and solo practice.",
+          "exe": "Unqualified.exe",
+          "args": "",
+          "size": 167832559,
+          "parts": [
+            {
+              "name": "unqualified-0.13.0.zip",
+              "size": 79177364,
+              "sha256": "6EEC18DCE49769C4F0501129F22B2663C98F084E0708909CCBDF3490831A9710"
+            }
+          ],
+          "tag": "unqualified-0.13.0"
+        }
+      ]
+    }
+  ],
+  "announcements": [],
+  "launcher": null
+}
