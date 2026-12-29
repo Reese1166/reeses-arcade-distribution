@@ -13,6 +13,23 @@
                       "hidden":  false,
                       "releases":  [
                                        {
+                                           "version":  "0.2.1",
+                                           "date":  "2026-12-29",
+                                           "channel":  "stable",
+                                           "notes":  "New Features\n\nAdded the ability to relocate the starting house.\n\nImproved camera controls, allowing left-click dragging alongside WASD movement.\n\nAdded the ability to relocate and rotate animal pens.\n\nIntroduced greater visual variety between animal pens.\n\nGameplay Improvements\n\nExtended the duration of seasons.\n\nAdjusted customer shopping hours to prevent late-night purchases.\n\nImproved animal movement for more natural and randomized behavior.\n\nImproved worker pathfinding to avoid crossing fields unless actively working in them.\n\nBug Fixes \u0026 Visual Improvements\n\nAddressed workers spending excessive time behind the market.\n\nAdjusted vehicle sizes to better match character proportions.\n\nImproved overall movement and navigation throughout the town.",
+                                           "exe":  "FarmLife.exe",
+                                           "args":  "",
+                                           "size":  108116165,
+                                           "parts":  [
+                                                         {
+                                                             "name":  "farm-life-0.2.1.zip",
+                                                             "size":  43519194,
+                                                             "sha256":  "4759C41D1202C08B6689D5D4E6E9F5288559C3CFEC8EA1DDCD8479C96DE7C8DF"
+                                                         }
+                                                     ],
+                                           "tag":  "farm-life-0.2.1"
+                                       },
+                                       {
                                            "version":  "0.2.0",
                                            "date":  "2026-12-29",
                                            "channel":  "stable",
