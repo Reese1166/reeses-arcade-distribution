@@ -4,7 +4,7 @@
                   {
                       "id":  "farm-life",
                       "name":  "Farm Life",
-                      "description":  "Farm Life is a farming and town management simulation where every decision shapes the future of your community. Grow crops, manage workers, purchase equipment, develop your town, and balance income against expenses as you build a thriving agricultural economy.\n\nStart small and expand your operations while managing resources, changing weather, and the everyday needs of your residents. Invest wisely, improve efficiency, and keep your finances under control.\n\nWill you build a prosperous farming community or watch everything fall apart?\n\nYour farm. Your town. Your decisions.",
+                      "description":  "Farm Life is a farming and town management simulation where every decision shapes the future of your community. Grow crops, manage workers, purchase equipment, develop your town, and balance income against expenses as you build a thriving agricultural economy.",
                       "requirements":  "Windows 10 or 11 • 64-bit",
                       "art":  [
                                   "farm-life.png",
